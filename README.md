@@ -191,3 +191,13 @@ Desenvolvido como projeto final de estudo em Python, Análise de Dados e Intelig
 **GitHub:** https://github.com/guilhermeabreusantosrodrigues-prog
 
 **Repositório:** https://github.com/guilhermeabreusantosrodrigues-prog/Data_Pilot
+
+## 🖥️ Demonstração da aplicação
+
+### Dashboard
+
+![Dashboard Data Pilot](screenshots/dashboard.webp)
+
+### Chat inteligente com IA
+
+![Chat Data Pilot](screenshots/chat.webp)
