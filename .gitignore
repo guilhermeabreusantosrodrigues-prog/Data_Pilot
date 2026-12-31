@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+
+# Chaves e configurações secretas
+.env
+
+# Arquivos Python temporários
+__pycache__/
+*.pyc
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
